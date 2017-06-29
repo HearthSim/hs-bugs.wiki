@@ -4,7 +4,7 @@ Label | Description | Note | Examples |
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) |  |  |  
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) |  |  |   
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) |  |  |   
-[brawl](https://github.com/HearthSim/hs-bugs/labelsbrawl/) |  |  |   
+[brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) |  |  |   
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) |  |  |   
 [display](https://github.com/HearthSim/hs-bugs/labels/display) |  |  |   
 [duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |  |  |   
