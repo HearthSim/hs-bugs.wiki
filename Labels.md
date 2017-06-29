@@ -24,4 +24,4 @@ Label | Description | Notes
 [sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | An issue that happens with the side bar. | 
 [spectator](https://github.com/HearthSim/hs-bugs/labels/spectator) | An issue that happens in spectator mode .| 
 [ui](https://github.com/HearthSim/hs-bugs/labels/ui) | Anything related to a menu, Card Manager, deck selection, in-game overlay, or options menu. | 
-[unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | An unconfirmed issue. | This Label should be removed when the issue is confirmed or changed to 'invalid'.
+[unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | An unconfirmed issue. | This Label should be removed when the issue is either confirmed or changed to 'invalid'.
