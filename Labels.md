@@ -1,15 +1,15 @@
 Label | Description | Notes
 ---|---|---
-[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues happen during gameplay in Adventure mode | Mutually exclusive with 'brawl' and 'gameplay'
+[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode | Mutually exclusive with 'brawl' and 'gameplay'
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | AI mistakes | 
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | In game animation errors | Mutually exclusive with 'display' and 'game board' | 
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Audio issue | 
-[brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues happen during gameplay in Tavern Brawl mode | Mutually exclusive with 'adventure' and 'gameplay' 
+[brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues that happen during gameplay in Tavern Brawl mode | Mutually exclusive with 'adventure' and 'gameplay' 
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | A crash or hang that occurs in the game client | 
 [display](https://github.com/HearthSim/hs-bugs/labels/display) | A visual issue that happens in gameplay | Mutually exclusive with 'animations' and 'game board' 
 [duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) | A duplicate issue | Remove the Milestone and all other Labels  
 [game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | An issue that is related to something on the game board | Mutually exclusive with 'animations' and 'display' 
-[gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues happen during gameplay in Play mode | Mutually exclusive with 'adventure' and 'brawl'
+[gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues that happen during gameplay in Play mode | Mutually exclusive with 'adventure' and 'brawl'
 [golden](https://github.com/HearthSim/hs-bugs/labels/golden) | An issue with the golden version of a card or hero | 
 [hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | An issue related to a Hero Skin | 
 [hotfix](https://github.com/HearthSim/hs-bugs/labels/hotfix) | This issue was fixed with a hotfix | 
