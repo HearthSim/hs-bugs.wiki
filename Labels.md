@@ -14,8 +14,9 @@ Label | Description
 [hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | Issues related to various Hero Skins. 
 [hotfix](https://github.com/HearthSim/hs-bugs/labels/hotfix) | Issues that have been fixed with a hotfix.
 [info leak](https://github.com/HearthSim/hs-bugs/labels/info%20leak) | Issues regarding information which should not be revealed to either player in the game client or in the game log. 
-[internal](https://github.com/HearthSim/hs-bugs/labels/internal) | Issues that do not fit any other label (for now). 
+[internal](https://github.com/HearthSim/hs-bugs/labels/internal) | Issues which are specific to the internals of the game and don't transpire down to users. These detectable by a user unless you are looking at game files, log files, etc.
 [invalid](https://github.com/HearthSim/hs-bugs/labels/invalid) | Issues that are not considered bugs or are false reports.<br> The milestone and all other labels should be removed from invalid issues. 
+[miscellaneous](https://github.com/HearthSim/hs-bugs/labels/miscellaneous) | Issues that do not fit any other label. 
 [may be intended](https://github.com/HearthSim/hs-bugs/labels/may%20be%20intended) | Issues about interactions which could be intended but have not been clarified yet by the developers. 
 [mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to the client on Android or iOS devices. 
 [network](https://github.com/HearthSim/hs-bugs/labels/network) | Network related issues. 
