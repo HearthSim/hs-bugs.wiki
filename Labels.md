@@ -5,10 +5,10 @@ Label | Description
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations.
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Issues regarding sound effects.
 [brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues happening during gameplay in Tavern Brawl mode. Tavern Brawl issues regarding game logic do not need an additional 'gameplay' label.
-[crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | Issues causing an animation hang which stops the game client from updating.
+[crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | Issues causing an animation hang which stops the game client from updating for one or both players.
 [display](https://github.com/HearthSim/hs-bugs/labels/display) | Visual issues that happen during the gameplay.
 [duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |Issues that have already been added. The milestone and all other labels should be removed from duplicate issues. 
-[game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | An issue that is related to something on the game board. | Mutually exclusive with 'animations' and 'display'. 
+[game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | Issues related to various game boards. | Mutually exclusive with 'animations' and 'display'. 
 [gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues regarding game logic happening during gameplay outside of Tavern Brawl and Adventure modes.  
 [golden](https://github.com/HearthSim/hs-bugs/labels/golden) | Issues with golden versions of the cards or heroes.  
 [hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | Issues related to various Hero Skins. 
@@ -17,7 +17,7 @@ Label | Description
 [internal](https://github.com/HearthSim/hs-bugs/labels/internal) | Issues that do not fit any other label (for now). 
 [invalid](https://github.com/HearthSim/hs-bugs/labels/invalid) | Issues that are not considered bugs or are false reports. The milestone and all other labels should be removed from invalid issues. 
 [may be intended](https://github.com/HearthSim/hs-bugs/labels/may%20be%20intended) | Issues about interactions which could be intended but have not been clarified yet by the developers. 
-[mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to clients running on Android or iOS. 
+[mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to the client on Android or iOS devices. 
 [network](https://github.com/HearthSim/hs-bugs/labels/network) | Network related issues. 
 [potentially fixed](https://github.com/HearthSim/hs-bugs/labels/potentially%20fixed) | Issues that might have been potentially fixed (usually listed in the patch notes), but have not been verified yet. This label should be removed after the issue has been verified either being fixed or not. Closed issues should not have this label.
 [quests](https://github.com/HearthSim/hs-bugs/labels/quests) | Issues regarding daily quests. 
