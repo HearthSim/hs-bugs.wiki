@@ -2,7 +2,7 @@ Label | Description
 ---|---
 [adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | <ul><li>Issues that happen during gameplay in Adventure mode.</li> <li>Redundant with 'brawl' and 'gameplay'.</li></ul>
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | AI mistakes. 
-[animations](https://github.com/HearthSim/hs-bugs/labels/animations) | In game animation errors. Redunant with 'display' and 'game board'. 
+[animations](https://github.com/HearthSim/hs-bugs/labels/animations) | In game animation errors. Redundant with 'display' and 'game board'. 
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Audio issues. | 
 [brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues that happen during gameplay in Tavern Brawl mode. | Mutually exclusive with 'adventure' and 'gameplay'. 
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | A crash or hang that occurs in the game client. | 
