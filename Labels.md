@@ -8,22 +8,22 @@ Label | Description
 [card properties](https://github.com/HearthSim/hs-bugs/labels/card%20properties) | Issues relating to a property of a card. Card text, referencedTags, type, etc.
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | Issues causing an animation hang which stops the game client from updating for one or both players.
 [display](https://github.com/HearthSim/hs-bugs/labels/display) | Visual issues that happen during the gameplay.
-[duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |Issues that have already been added. The milestone and all other labels should be removed from duplicate issues. 
+[duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |Issues that have already been added. The milestone and all other labels should be removed from duplicate issues.
 [game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | Issues related to various game boards.
-[gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues regarding game logic happening during gameplay outside of Tavern Brawl and Adventure modes.  
-[golden](https://github.com/HearthSim/hs-bugs/labels/golden) | Issues with golden versions of the cards or heroes.  
-[hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | Issues related to various Hero Skins. 
+[gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues regarding game logic happening during gameplay outside of Tavern Brawl and Adventure modes.
+[golden](https://github.com/HearthSim/hs-bugs/labels/golden) | Issues with golden versions of the cards or heroes.
+[hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | Issues related to various Hero Skins.
 [hotfix](https://github.com/HearthSim/hs-bugs/labels/hotfix) | Issues that have been fixed with a hotfix.
-[info leak](https://github.com/HearthSim/hs-bugs/labels/info%20leak) | Issues regarding information which should not be revealed to either player in the game client or in the game log. 
-[internal](https://github.com/HearthSim/hs-bugs/labels/internal) | Issues which are specific to the internals of the game and don't transpire down to users. These detectable by a user unless you are looking at game files, log files, etc.
-[invalid](https://github.com/HearthSim/hs-bugs/labels/invalid) | Issues that are not considered bugs or are false reports.<br> The milestone and all other labels should be removed from invalid issues. 
-[miscellaneous](https://github.com/HearthSim/hs-bugs/labels/miscellaneous) | Issues that do not fit any other label. 
-[may be intended](https://github.com/HearthSim/hs-bugs/labels/may%20be%20intended) | Issues about interactions which could be intended but have not been clarified yet by the developers. 
-[mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to the client on Android or iOS devices. 
-[network](https://github.com/HearthSim/hs-bugs/labels/network) | Network related issues. 
+[info leak](https://github.com/HearthSim/hs-bugs/labels/info%20leak) | Issues regarding information which should not be revealed to either player in the game client or in the game log.
+[internal](https://github.com/HearthSim/hs-bugs/labels/internal) | Issues which are specific to the internals of the game and don't transpire down to users. These are not detectable by a user unless they are looking at game files, log files, etc.
+[invalid](https://github.com/HearthSim/hs-bugs/labels/invalid) | Issues that are not considered bugs or are false reports.<br> The milestone and all other labels should be removed from invalid issues.
+[miscellaneous](https://github.com/HearthSim/hs-bugs/labels/miscellaneous) | Issues that do not fit in any other category. 
+[may be intended](https://github.com/HearthSim/hs-bugs/labels/may%20be%20intended) | Issues about interactions which could be intended but have not been clarified yet by the developers.
+[mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to the client on Android or iOS devices.
+[network](https://github.com/HearthSim/hs-bugs/labels/network) | Network related issues.
 [potentially fixed](https://github.com/HearthSim/hs-bugs/labels/potentially%20fixed) | Issues that might have been potentially fixed (usually listed in the patch notes), but have not been verified yet. [_This label should be removed after the issue has been verified either being fixed or not. Closed issues should not have this label._]
-[quests](https://github.com/HearthSim/hs-bugs/labels/quests) | Issues regarding daily quests. 
-[sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | Issues related to the history sidebar. 
+[quests](https://github.com/HearthSim/hs-bugs/labels/quests) | Issues regarding daily quests.
+[sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | Issues related to the history sidebar.
 [spectator](https://github.com/HearthSim/hs-bugs/labels/spectator) | Issues happening in spectator mode.
-[ui](https://github.com/HearthSim/hs-bugs/labels/ui) | Issues related to the collection, deck selection, game lobby, various menus or in-game overlay (such as your rank during the game). 
+[ui](https://github.com/HearthSim/hs-bugs/labels/ui) | Issues related to the collection, deck selection, game lobby, various menus or in-game overlay (such as your rank during the game).
 [unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | Issues containing reports that have not been verified yet. [_This label should be removed after the issue has been either confirmed or changed to 'invalid'._]
