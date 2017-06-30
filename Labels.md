@@ -4,7 +4,7 @@ Label | Description
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | Issues with AI gameplay.
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations.
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Issues regarding sound effects.
-[brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues happening during gameplay in Tavern Brawl mode.<br> Tavern Brawl issues regarding game logic do not need an additional 'gameplay' label.
+[brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues happening during gameplay in Tavern Brawl mode. [Tavern Brawl issues regarding game logic do not need an additional 'gameplay' label.]
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | Issues causing an animation hang which stops the game client from updating for one or both players.
 [display](https://github.com/HearthSim/hs-bugs/labels/display) | Visual issues that happen during the gameplay.
 [duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |Issues that have already been added. The milestone and all other labels should be removed from duplicate issues. 
@@ -24,4 +24,4 @@ Label | Description
 [sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | Issues related to the history sidebar. 
 [spectator](https://github.com/HearthSim/hs-bugs/labels/spectator) | Issues happening in spectator mode.
 [ui](https://github.com/HearthSim/hs-bugs/labels/ui) | Issues related to the collection, deck selection, game lobby, various menus or in-game overlay (such as your rank during the game). 
-[unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | Issues containing reports that have not been verified yet.<br> This label should be removed after the issue has been either confirmed or changed to 'invalid'. 
+[unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | Issues containing reports that have not been verified yet. [_This label should be removed after the issue has been either confirmed or changed to 'invalid'._]
