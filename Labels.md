@@ -19,7 +19,7 @@ Label | Description
 [may be intended](https://github.com/HearthSim/hs-bugs/labels/may%20be%20intended) | Issues about interactions which could be intended but have not been clarified yet by the developers. 
 [mobile](https://github.com/HearthSim/hs-bugs/labels/mobile) | Issues related to the client on Android or iOS devices. 
 [network](https://github.com/HearthSim/hs-bugs/labels/network) | Network related issues. 
-[potentially fixed](https://github.com/HearthSim/hs-bugs/labels/potentially%20fixed) | Issues that might have been potentially fixed (usually listed in the patch notes), but have not been verified yet.<br> This label should be removed after the issue has been verified either being fixed or not. Closed issues should not have this label.
+[potentially fixed](https://github.com/HearthSim/hs-bugs/labels/potentially%20fixed) | Issues that might have been potentially fixed (usually listed in the patch notes), but have not been verified yet. _This label should be removed after the issue has been verified either being fixed or not. Closed issues should not have this label._
 [quests](https://github.com/HearthSim/hs-bugs/labels/quests) | Issues regarding daily quests. 
 [sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | Issues related to the history sidebar. 
 [spectator](https://github.com/HearthSim/hs-bugs/labels/spectator) | Issues happening in spectator mode.
