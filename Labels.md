@@ -8,7 +8,7 @@ Label | Description
 [crash/hang](https://github.com/HearthSim/hs-bugs/labels/crash%2Fhang) | Issues causing an animation hang which stops the game client from updating for one or both players.
 [display](https://github.com/HearthSim/hs-bugs/labels/display) | Visual issues that happen during the gameplay.
 [duplicate](https://github.com/HearthSim/hs-bugs/labels/duplicate) |Issues that have already been added. The milestone and all other labels should be removed from duplicate issues. 
-[game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | Issues related to various game boards. | Mutually exclusive with 'animations' and 'display'. 
+[game board](https://github.com/HearthSim/hs-bugs/labels/game%20board) | Issues related to various game boards.
 [gameplay](https://github.com/HearthSim/hs-bugs/labels/gameplay) | Issues regarding game logic happening during gameplay outside of Tavern Brawl and Adventure modes.  
 [golden](https://github.com/HearthSim/hs-bugs/labels/golden) | Issues with golden versions of the cards or heroes.  
 [hero skins](https://github.com/HearthSim/hs-bugs/labels/hero%20skins) | Issues related to various Hero Skins. 
