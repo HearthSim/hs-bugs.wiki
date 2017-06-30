@@ -1,6 +1,6 @@
-Label | Description | Notes
----|---|---
-[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode. | Mutually exclusive with 'brawl' and 'gameplay'. 
+Label | Description
+---|---
+[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | <ul><li>Issues that happen during gameplay in Adventure mode.</li> <li>Redundant with 'brawl' and 'gameplay'.</li></ul>
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | AI mistakes. | 
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | In game animation errors. | Mutually exclusive with 'display' and 'game board'. | 
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Audio issues. | 
