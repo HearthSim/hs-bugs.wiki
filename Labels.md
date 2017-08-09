@@ -1,6 +1,6 @@
 Label | Description
 ---|---
-[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode. [_If relating to a specific encounter, start the title with '\<Boss Name\>:'. Adventure issues regarding game logic do not need an additional 'gameplay' label._]
+[adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode. [_If relating to a specific encounter, start the title with '\<Boss Name\>:'. Specify Normal or Heroic, if needed. Adventure issues regarding game logic do not need an additional 'gameplay' label._]
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | Issues with AI gameplay.
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations.
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Issues regarding sound effects.
