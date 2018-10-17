@@ -25,6 +25,6 @@ Label | Description
 [quests](https://github.com/HearthSim/hs-bugs/labels/quests) | Issues regarding daily quests.
 [sidebar](https://github.com/HearthSim/hs-bugs/labels/sidebar) | Issues related to the history sidebar.
 [spectator](https://github.com/HearthSim/hs-bugs/labels/spectator) | Issues happening in spectator mode.
-[time-sensitive](https://github.com/HearthSim/hs-bugs/labels/time-sensitive) | Issues that occur with time limited content. If the content is fully removed, then the issue can be closed. If the content is still in the game but not currently accessible, then the issue should remain open.
+[time-sensitive](https://github.com/HearthSim/hs-bugs/labels/time-sensitive) | Issues that occur with time limited content. If the content is fully removed, then the issue can be closed. If the content is still in the game but not currently accessible, then the issue should remain open. [_Tavern Brawls are inherently time sensitive. Issues with a 'brawl' label do not also need a 'time-sensitive' label._]
 [ui](https://github.com/HearthSim/hs-bugs/labels/ui) | Issues related to the collection, deck selection, game lobby, various menus or in-game overlay (such as your rank during the game).
 [unconfirmed](https://github.com/HearthSim/hs-bugs/labels/unconfirmed) | Issues containing reports that have not been verified yet. [_This label should be removed after the issue has been either confirmed or changed to 'invalid'._]
