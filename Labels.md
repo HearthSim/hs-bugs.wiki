@@ -2,7 +2,7 @@ Label | Description
 ---|---
 [adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode. [_If relating to a specific encounter, start the title with '\<Boss Name\>:'. Specify Normal or Heroic, if needed. Adventure issues regarding game logic do not need an additional 'gameplay' label._]
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | Issues with AI gameplay.
-[animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations.
+[animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations during gameplay.
 [audio](https://github.com/HearthSim/hs-bugs/labels/audio) | Issues regarding sound effects.
 [brawl](https://github.com/HearthSim/hs-bugs/labels/brawl) | Issues happening during gameplay in Tavern Brawl mode. [_If relating to a specific Tavern Brawl, start the title with '\<Brawl Name\>:'. Tavern Brawl issues regarding game logic do not need an additional 'gameplay' label._]
 [card properties](https://github.com/HearthSim/hs-bugs/labels/card%20properties) | Issues relating to a property of a card. Card text, referencedTags, type, etc.
