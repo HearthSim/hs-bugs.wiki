@@ -21,6 +21,7 @@
     1. 'Create milestone'
 1. Edit the previous Milestone
     1. Set the Due date to the release date of they new Milestone
+    1. 'Save changes'
 
 # Template
 ```
