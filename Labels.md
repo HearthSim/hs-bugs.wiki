@@ -1,6 +1,6 @@
 Label | Description
 ---|---
-[account](https://github.com/HearthSim/hs-bugs/labels/account) | Issues that happen outside of gameplay that are due to issues with the server. If the client is involved, consider using UI instead. Examples are quest progress, incorrect game wins, missing card backs, and issues with experience or leveling.
+[account](https://github.com/HearthSim/hs-bugs/labels/account) | Issues that happen outside of gameplay that are due to issues with the server. If the client is involved, consider using 'UI' instead. Examples are quest progress, incorrect game wins, missing card backs, and issues with experience or leveling.
 [adventure](https://github.com/HearthSim/hs-bugs/labels/adventure) | Issues that happen during gameplay in Adventure mode. [_If relating to a specific encounter, start the title with '\<Boss Name\>:'. Specify Normal or Heroic, if needed. Adventure issues regarding game logic do not need an additional 'gameplay' label._]
 [ai](https://github.com/HearthSim/hs-bugs/labels/ai) | Issues with AI gameplay.
 [animations](https://github.com/HearthSim/hs-bugs/labels/animations) | Issues related to card animations during gameplay.
